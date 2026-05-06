@@ -1,0 +1,189 @@
+/* Main card that holds the whole calculator */
+.app-container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  padding: 32px 24px;
+  width: 100%;
+  max-width: 480px; /* caps width on desktop; full-width on small screens */
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px;
+  color: #2d3748;
+}
+
+/* Shared section spacing */
+.section {
+  margin-bottom: 24px;
+}
+
+.section-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #718096;
+  margin-bottom: 10px;
+}
+
+/* Text inputs (bill amount, custom tip, people count) */
+.text-input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1.1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s;
+  color: #2d3748;
+}
+
+.text-input:focus {
+  border-color: #667eea;
+}
+
+/* Grid of tip percentage buttons */
+.tip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.tip-btn {
+  padding: 12px 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f7fafc;
+  cursor: pointer;
+  transition: all 0.15s;
+  color: #4a5568;
+}
+
+.tip-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+/* Highlighted state for the currently selected tip */
+.tip-btn.active {
+  background: #667eea;
+  border-color: #667eea;
+  color: #ffffff;
+}
+
+/* Custom tip input sits in the grid alongside the buttons */
+.custom-tip-input {
+  padding: 12px 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s;
+  color: #2d3748;
+  width: 100%;
+}
+
+.custom-tip-input:focus {
+  border-color: #667eea;
+}
+
+/* +/- stepper for number of people */
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stepper-btn {
+  width: 44px;
+  height: 44px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f7fafc;
+  cursor: pointer;
+  transition: all 0.15s;
+  color: #4a5568;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stepper-btn:hover:not(:disabled) {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.stepper-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.stepper-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  min-width: 32px;
+  text-align: center;
+  color: #2d3748;
+}
+
+/* Results card at the bottom */
+.results-card {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 14px;
+  padding: 24px 20px;
+  color: #ffffff;
+  margin-top: 8px;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+/* Dividing line between result rows */
+.result-row + .result-row {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.result-label {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.result-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* "Per person" row is slightly larger to stand out */
+.result-row.highlight .result-label {
+  font-size: 1rem;
+  font-weight: 600;
+  opacity: 1;
+}
+
+.result-row.highlight .result-value {
+  font-size: 1.5rem;
+}
+
+/* Placeholder shown before any bill is entered */
+.results-placeholder {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 0.9rem;
+  padding: 20px 0 4px;
+}

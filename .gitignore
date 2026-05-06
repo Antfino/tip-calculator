@@ -1,0 +1,7 @@
+# These are auto-generated and should never be uploaded to GitHub
+node_modules
+dist
+
+# Editor and OS files
+.DS_Store
+.vscode
