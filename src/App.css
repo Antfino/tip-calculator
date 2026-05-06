@@ -1,119 +1,146 @@
-/* Main card that holds the whole calculator */
+/* ── Card ─────────────────────────────────────────────────────────── */
 .app-container {
-  background: #ffffff;
-  border-radius: 16px;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
-  padding: 32px 24px;
+  background: #faf7f2;           /* cream card */
+  border: 1px solid #c8b99a;    /* warm tan border, like aged paper */
+  border-radius: 4px;            /* nearly square corners — classic, not bubbly */
+  box-shadow: 0 2px 16px rgba(28, 43, 30, 0.10);
+  padding: 36px 28px;
   width: 100%;
-  max-width: 480px; /* caps width on desktop; full-width on small screens */
+  max-width: 460px;
 }
 
+/* ── Title ───────────────────────────────────────────────────────── */
 .app-title {
-  font-size: 1.5rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.7rem;
   font-weight: 700;
   text-align: center;
-  margin-bottom: 28px;
-  color: #2d3748;
+  color: #1c2b1e;
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
 }
 
-/* Shared section spacing */
+.app-subtitle {
+  text-align: center;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #7a6a50;
+  margin-bottom: 32px;
+}
+
+/* Thin decorative rule under the title area */
+.title-divider {
+  width: 48px;
+  height: 1px;
+  background: #9a7d4a;
+  margin: 10px auto 28px;
+}
+
+/* ── Section labels ───────────────────────────────────────────────── */
 .section {
-  margin-bottom: 24px;
+  margin-bottom: 26px;
 }
 
 .section-label {
   display: block;
-  font-size: 0.85rem;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.72rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #718096;
+  letter-spacing: 0.14em;
+  color: #7a6a50;              /* muted gold-brown */
   margin-bottom: 10px;
 }
 
-/* Text inputs (bill amount, custom tip, people count) */
+/* ── Text inputs ──────────────────────────────────────────────────── */
 .text-input {
   width: 100%;
-  padding: 12px 14px;
-  font-size: 1.1rem;
-  border: 2px solid #e2e8f0;
-  border-radius: 10px;
+  padding: 11px 14px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.05rem;
+  border: 1px solid #c8b99a;
+  border-radius: 3px;
+  background: #fdf9f4;
   outline: none;
   transition: border-color 0.2s;
-  color: #2d3748;
+  color: #1c2b1e;
 }
 
 .text-input:focus {
-  border-color: #667eea;
+  border-color: #2c4a2e;        /* deep forest green on focus */
 }
 
-/* Grid of tip percentage buttons */
+/* ── Tip buttons ──────────────────────────────────────────────────── */
 .tip-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
+  gap: 8px;
 }
 
 .tip-btn {
-  padding: 12px 8px;
-  font-size: 1rem;
+  padding: 11px 8px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.95rem;
   font-weight: 600;
-  border: 2px solid #e2e8f0;
-  border-radius: 10px;
-  background: #f7fafc;
+  border: 1px solid #c8b99a;
+  border-radius: 3px;
+  background: #fdf9f4;
   cursor: pointer;
   transition: all 0.15s;
-  color: #4a5568;
+  color: #3d3220;
 }
 
 .tip-btn:hover {
-  border-color: #667eea;
-  color: #667eea;
+  border-color: #2c4a2e;
+  color: #2c4a2e;
+  background: #f0ebe0;
 }
 
-/* Highlighted state for the currently selected tip */
 .tip-btn.active {
-  background: #667eea;
-  border-color: #667eea;
-  color: #ffffff;
+  background: #2c4a2e;          /* forest green fill when selected */
+  border-color: #2c4a2e;
+  color: #f5f0e6;
 }
 
-/* Custom tip input sits in the grid alongside the buttons */
+/* ── Custom tip input ─────────────────────────────────────────────── */
 .custom-tip-input {
-  padding: 12px 8px;
-  font-size: 1rem;
+  padding: 11px 8px;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.95rem;
   font-weight: 600;
-  border: 2px solid #e2e8f0;
-  border-radius: 10px;
+  border: 1px solid #c8b99a;
+  border-radius: 3px;
   text-align: center;
+  background: #fdf9f4;
   outline: none;
   transition: border-color 0.2s;
-  color: #2d3748;
+  color: #1c2b1e;
   width: 100%;
 }
 
 .custom-tip-input:focus {
-  border-color: #667eea;
+  border-color: #2c4a2e;
 }
 
-/* +/- stepper for number of people */
+/* ── People stepper ───────────────────────────────────────────────── */
 .stepper {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
 }
 
 .stepper-btn {
-  width: 44px;
-  height: 44px;
-  font-size: 1.4rem;
-  font-weight: 700;
-  border: 2px solid #e2e8f0;
-  border-radius: 10px;
-  background: #f7fafc;
+  width: 42px;
+  height: 42px;
+  font-size: 1.3rem;
+  font-weight: 400;
+  border: 1px solid #c8b99a;
+  border-radius: 3px;
+  background: #fdf9f4;
   cursor: pointer;
   transition: all 0.15s;
-  color: #4a5568;
+  color: #3d3220;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -121,29 +148,29 @@
 }
 
 .stepper-btn:hover:not(:disabled) {
-  border-color: #667eea;
-  color: #667eea;
+  border-color: #2c4a2e;
+  color: #2c4a2e;
 }
 
 .stepper-btn:disabled {
-  opacity: 0.4;
+  opacity: 0.35;
   cursor: not-allowed;
 }
 
 .stepper-value {
-  font-size: 1.3rem;
-  font-weight: 700;
-  min-width: 32px;
-  text-align: center;
-  color: #2d3748;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  min-width: 80px;
+  color: #1c2b1e;
 }
 
-/* Results card at the bottom */
+/* ── Results card ─────────────────────────────────────────────────── */
 .results-card {
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  border-radius: 14px;
-  padding: 24px 20px;
-  color: #ffffff;
+  background: #1c2b1e;          /* dark forest green — like a leather ledger */
+  border-radius: 3px;
+  padding: 24px 22px;
+  color: #f5f0e6;               /* warm cream text */
   margin-top: 8px;
 }
 
@@ -151,39 +178,44 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 8px 0;
+  padding: 9px 0;
 }
 
-/* Dividing line between result rows */
 .result-row + .result-row {
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-top: 1px solid rgba(200, 185, 154, 0.2);   /* faint gold divider */
 }
 
 .result-label {
-  font-size: 0.9rem;
-  opacity: 0.85;
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.7;
 }
 
 .result-value {
-  font-size: 1.2rem;
-  font-weight: 700;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
-/* "Per person" row is slightly larger to stand out */
+/* Per-person highlight row */
 .result-row.highlight .result-label {
-  font-size: 1rem;
-  font-weight: 600;
-  opacity: 1;
+  font-size: 0.88rem;
+  opacity: 0.9;
 }
 
 .result-row.highlight .result-value {
   font-size: 1.5rem;
+  color: #c8b99a;               /* gold accent for the hero number */
 }
 
-/* Placeholder shown before any bill is entered */
+/* ── Placeholder ──────────────────────────────────────────────────── */
 .results-placeholder {
   text-align: center;
-  color: #a0aec0;
-  font-size: 0.9rem;
-  padding: 20px 0 4px;
+  color: #a89880;
+  font-size: 0.85rem;
+  font-style: italic;
+  padding: 18px 0 4px;
 }

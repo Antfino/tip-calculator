@@ -19,7 +19,9 @@ export default function App() {
 
   return (
     <div className="app-container">
-      <h1 className="app-title">Tip Calculator</h1>
+      <h1 className="app-title">The Gratuity</h1>
+      <div className="title-divider" />
+      <p className="app-subtitle">Bill &amp; Tip Calculator</p>
 
       {/* Each section is its own component — easier to read and modify later */}
       <BillInput bill={bill} onBillChange={setBill} />
